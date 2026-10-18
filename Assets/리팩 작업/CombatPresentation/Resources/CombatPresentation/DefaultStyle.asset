@@ -12,14 +12,14 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b00ae8b90045cd740b485b69fa59fec6, type: 3}
   m_Name: DefaultStyle
   m_EditorClassIdentifier: 
-  healthy: {r: 0.24, g: 1, b: 0.62, a: 1}
-  warning: {r: 1, g: 0.79, b: 0.22, a: 1}
+  healthy: {r: 0.12, g: 0.65, b: 1, a: 1}
+  warning: {r: 1, g: 0.79, b: 0.12, a: 1}
   critical: {r: 1, g: 0.24, b: 0.29, a: 1}
-  broken: {r: 0.32, g: 0.38, b: 0.43, a: 0.38}
+  broken: {r: 1, g: 0.12, b: 0.15, a: 1}
   unavailable: {r: 0.22, g: 0.29, b: 0.34, a: 0.25}
   guardColor: {r: 0.22, g: 0.78, b: 1, a: 1}
   justColor: {r: 0.4, g: 0.86, b: 1, a: 1}
-  scanHudOffset: {x: -28, y: -110}
+  scanHudOffset: {x: 70, y: -80}
   scanHudScale: 1
   warningAt: 0.66
   criticalAt: 0.33

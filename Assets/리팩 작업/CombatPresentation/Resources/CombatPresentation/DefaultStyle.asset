@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b00ae8b90045cd740b485b69fa59fec6, type: 3}
+  m_Name: DefaultStyle
+  m_EditorClassIdentifier: 
+  healthy: {r: 0.24, g: 1, b: 0.62, a: 1}
+  warning: {r: 1, g: 0.79, b: 0.22, a: 1}
+  critical: {r: 1, g: 0.24, b: 0.29, a: 1}
+  broken: {r: 0.32, g: 0.38, b: 0.43, a: 0.38}
+  unavailable: {r: 0.22, g: 0.29, b: 0.34, a: 0.25}
+  guardColor: {r: 0.22, g: 0.78, b: 1, a: 1}
+  justColor: {r: 0.4, g: 0.86, b: 1, a: 1}
+  scanHudOffset: {x: -28, y: -110}
+  scanHudScale: 1
+  warningAt: 0.66
+  criticalAt: 0.33
+  effectDuration: 0.55
+  effectScale: 0.85
+  maxActiveEffects: 8
+  targetTimeout: 8
+  parryEffectPrefab: {fileID: 1908289038563499756, guid: 8b356f20617017b49ab7941a26d1635d,
+    type: 3}
+  parrySound: {fileID: 8300000, guid: 71068196ecfe5964f9532af54f6da989, type: 3}
+  soundVolume: 0.65
+  defaultSilhouette: {fileID: 11400000, guid: a121917060aa23744b7605c1c2fb6a13, type: 2}

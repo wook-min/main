@@ -5,6 +5,18 @@ EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
   m_Scenes:
+  - enabled: 1
+    path: Assets/scenes/TitleMapTest.unity
+    guid: 85ebf97788aa0384ab8a3d576195c568
+  - enabled: 1
+    path: "Assets/\uB9AC\uD329 \uC791\uC5C5/Scene/DroneTutorialCombat.unity"
+    guid: 89af56f683928e17bd6e2bb4e41c2e07
+  - enabled: 1
+    path: "Assets/\uB9AC\uD329 \uC791\uC5C5/Scene/TitleMapTest 2.unity"
+    guid: 849a5e93252b2224fa5d8bdc94bd797d
+  - enabled: 1
+    path: "Assets/\uB9AC\uD329 \uC791\uC5C5/Scene/ParryDemo_20261025.unity"
+    guid: 25f6652b26babb3ed168b3c1819641c2
   - enabled: 0
     path: Assets/MFPS/Scenes/MainMenu.unity
     guid: fcfe9637e4043474a98d431ae71e26c2
@@ -29,7 +41,7 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/scenes/BattleMap.unity
     guid: 51b74023303d8a249b00c9184054208c
-  - enabled: 1
+  - enabled: 0
     path: "Assets/\uC791\uC5C5/\uAE30\uD0C0/Test.unity"
     guid: 8688b594948ac4745a8375ff5ca217a6
   - enabled: 1
@@ -57,4 +69,6 @@ EditorBuildSettings:
       type: 2}
     com.unity.input.settings: {fileID: 11400000, guid: 71381723d3b27bb42a530f1c504ef049,
       type: 2}
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 9d4a92042d416b64185bbf94f8ea6d41,
+      type: 3}
   m_UseUCBPForAssetBundles: 0

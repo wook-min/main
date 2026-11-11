@@ -1,8 +1,8 @@
 {
   "dependencies": {
     "com.autodesk.fbx": {
-      "version": "5.1.1",
-      "depth": 0,
+      "version": "5.1.3",
+      "depth": 2,
       "source": "registry",
       "dependencies": {},
       "url": "https://packages.unity.com"
@@ -13,6 +13,15 @@
       "source": "git",
       "dependencies": {},
       "hash": "f213ff497e4ff462a77319cf677cf20cc0860ca9"
+    },
+    "com.team_skyseoul.auto_creation_tool": {
+      "version": "file:AutoCreationTool",
+      "depth": 0,
+      "source": "embedded",
+      "dependencies": {
+        "com.unity.formats.fbx": "5.1.6",
+        "com.unity.nuget.newtonsoft-json": "3.2.1"
+      }
     },
     "com.unity.2d.sprite": {
       "version": "1.0.0",
@@ -56,12 +65,12 @@
       "url": "https://packages.unity.com"
     },
     "com.unity.behavior": {
-      "version": "1.0.11",
+      "version": "1.0.16",
       "depth": 0,
       "source": "registry",
       "dependencies": {
         "com.unity.burst": "1.7.2",
-        "com.unity.dt.app-ui": "2.0.0-pre.16",
+        "com.unity.dt.app-ui": "2.0.0",
         "com.unity.modules.ai": "1.0.0",
         "com.unity.collections": "2.1.4",
         "com.unity.modules.audio": "1.0.0",
@@ -121,7 +130,7 @@
       "url": "https://packages.unity.com"
     },
     "com.unity.dt.app-ui": {
-      "version": "2.0.0-pre.16",
+      "version": "2.0.0",
       "depth": 1,
       "source": "registry",
       "dependencies": {
@@ -139,11 +148,11 @@
       "dependencies": {}
     },
     "com.unity.formats.fbx": {
-      "version": "5.1.3",
-      "depth": 0,
+      "version": "5.1.6",
+      "depth": 1,
       "source": "registry",
       "dependencies": {
-        "com.autodesk.fbx": "5.1.1",
+        "com.autodesk.fbx": "5.1.3",
         "com.unity.timeline": "1.7.1"
       },
       "url": "https://packages.unity.com"

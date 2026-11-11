@@ -646,6 +646,15 @@
         "com.unity.modules.jsonserialize": "1.0.0",
         "com.unity.modules.subsystems": "1.0.0"
       }
+    },
+    "com.team_skyseoul.auto_creation_tool": {
+      "version": "file:AutoCreationTool",
+      "depth": 0,
+      "source": "embedded",
+      "dependencies": {
+        "com.unity.formats.fbx": "5.1.6",
+        "com.unity.nuget.newtonsoft-json": "3.2.1"
+      }
     }
   }
 }

@@ -17,7 +17,7 @@ EditorBuildSettings:
     guid: 849a5e93252b2224fa5d8bdc94bd797d
   - enabled: 1
     path: Assets/scenes/Title_1116.unity
-    guid: d42173805888c3b439ff69878610e1b7
+    guid: 17e6512c39c72e549895759c343affe4
   - enabled: 1
     path: Assets/scenes/ZombieBattleTest.unity
     guid: b5ce8a9ec6a4677489d4b981e0739da6
